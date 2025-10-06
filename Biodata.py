@@ -1,0 +1,10 @@
+#Program membuat biodata
+print("===BIODATA===")
+print("Nama Lengkap: Efigenia Sejuinha Guterres Fernandes")
+print("Nama_Panggilan: Zenina")
+print("NIM: 1202507011")
+print("Universitas: Universitas Muhammadiyah PKU Surakarta")
+print("Jurusan: Informatika")
+print("Asal_Sekolah: Liceu 4 de Setembro Viqueque")
+print("Hobi: Menyanyi")
+print("Cita-Cita: Software Engineer Rasa Musik")
